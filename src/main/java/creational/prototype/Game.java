@@ -8,7 +8,7 @@ public class Game implements Cloneable {
     public Game(Game game) {
         this.id=game.id;
         this.name=game.name;
-        this.membership=new Membership();
+        this.membership=game.getMembership();
     }
 
     public Game() {
@@ -33,7 +33,7 @@ public class Game implements Cloneable {
     @Override
     protected Game clone() throws CloneNotSupportedException {
         Game clone = (Game) super.clone();
-        clone.setMembership(new Membership());
+       // clone.setMembership(new Membership());
         return clone;
     }
 

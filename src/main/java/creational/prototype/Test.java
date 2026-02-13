@@ -2,6 +2,7 @@ package creational.prototype;
 
 public class Test {
     public static void main(String[] args) throws CloneNotSupportedException {
+        System.gc();
         Game game = new Game();
         game.setId(1);
         game.setName("PUBG");
