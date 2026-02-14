@@ -1,4 +1,4 @@
-package structural.facade;
+package structural.facade.payments;
 
 public class PaymentFacade {
     private CardValidator cardValidator;
@@ -31,7 +31,7 @@ public class PaymentFacade {
         String tnxId = paymentProcessor.debit(carNumber, amount);
         notificationService.notifyUser(email,tnxId);
 
-        System.out.println("Payment processed successfully.....");
+        System.out.println("________________________PAYMENTS PROCESSED SUCCESSFULLY ________________");
     }
 
 }

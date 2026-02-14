@@ -1,4 +1,4 @@
-package structural.facade;
+package structural.facade.payments;
 
 public class PaymentsClient {
     public static void main(String[] args) {

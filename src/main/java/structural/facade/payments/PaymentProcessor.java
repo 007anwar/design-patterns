@@ -1,4 +1,4 @@
-package structural.facade;
+package structural.facade.payments;
 
 public class PaymentProcessor {
     public String debit(String cardNumber,double amount)

@@ -3,7 +3,7 @@ package structural.composite;
 import java.util.ArrayList;
 import java.util.List;
 
-public class PaymentGrout implements Payment {
+public class PaymentGroup implements Payment {
     List<Payment> payments=new ArrayList<>();
 
     public void addPayment(Payment payment)

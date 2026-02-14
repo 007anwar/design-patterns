@@ -1,4 +1,4 @@
-package structural.facade;
+package structural.facade.payments;
 
 public class FraudCheck {
     public boolean performFraudCheck(String cardNumber){

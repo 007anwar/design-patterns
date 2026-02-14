@@ -1,4 +1,4 @@
-package structural.facade;
+package structural.facade.payments;
 
 public class NotificationService {
     public void notifyUser(String email,String tnxId){
